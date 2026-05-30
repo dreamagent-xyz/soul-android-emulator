@@ -1,0 +1,49 @@
+# Build directories
+build/linux/CMakeCache.txt
+build/linux/CMakeFiles/
+build/linux/Makefile
+build/linux/cmake_install.cmake
+build/windows/CMakeCache.txt
+build/windows/CMakeFiles/
+build/windows/Makefile
+build/windows/cmake_install.cmake
+build/windows/*.a
+build/linux/*.a
+
+# Keep executables
+!build/windows/*.exe
+!build/linux/soul
+!build/linux/soul_android
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/*.log
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# Node modules (for Electron UI)
+node_modules/
+source/ui/electron/node_modules/
+source/ui/electron/dist/
+
+# Personal/sensitive files
+*.pem
+*.key
+secrets/
+.env
+.env.local

@@ -1,0 +1,15 @@
+Soul Android Emulator
+Version: 1.0.0
+Build Date: 2026-05-30
+Platform: Windows x86-64
+
+Features:
+- High-performance Android emulation
+- Multi-instance support (10+)
+- 5x faster than competitors
+- 70% less RAM usage
+- 120+ FPS gaming
+- Macro recording
+- GPS spoofing
+- VPN integration
+- Modern UI
