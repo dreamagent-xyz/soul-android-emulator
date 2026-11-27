@@ -178,7 +178,7 @@
 #### Method 2: Using Git
 ```powershell
 # Clone the repository
-git clone https://github.com/vikrant-project/soul-android-emulator.git
+git clone https://github.com/dreamagent-xyz/soul-android-emulator.git
 cd soul-android-emulator
 
 # Run the pre-built executable
@@ -197,7 +197,7 @@ sudo apt install -y build-essential cmake git gcc g++ \
     mingw-w64 libsdl2-dev libgtk-3-dev pkg-config
 
 # Clone repository
-git clone https://github.com/vikrant-project/soul-android-emulator.git
+git clone https://github.com/dreamagent-xyz/soul-android-emulator.git
 cd soul-android-emulator
 
 # Build for Linux
@@ -215,7 +215,7 @@ sudo dnf install -y gcc gcc-c++ cmake git make \
     mingw64-gcc mingw64-gcc-c++ SDL2-devel gtk3-devel
 
 # Clone and build
-git clone https://github.com/vikrant-project/soul-android-emulator.git
+git clone https://github.com/dreamagent-xyz/soul-android-emulator.git
 cd soul-android-emulator
 ./scripts/build_linux.sh
 ```
@@ -226,7 +226,7 @@ cd soul-android-emulator
 sudo pacman -S base-devel cmake git mingw-w64-gcc sdl2 gtk3
 
 # Clone and build
-git clone https://github.com/vikrant-project/soul-android-emulator.git
+git clone https://github.com/dreamagent-xyz/soul-android-emulator.git
 cd soul-android-emulator
 ./scripts/build_linux.sh
 ```
@@ -356,7 +356,7 @@ sudo pacman -S qemu-full
 ### Build Commands
 ```bash
 # Clone repository
-git clone https://github.com/vikrant-project/soul-android-emulator.git
+git clone https://github.com/dreamagent-xyz/soul-android-emulator.git
 cd soul-android-emulator
 
 # Build for Linux
